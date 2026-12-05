@@ -4,7 +4,7 @@
 
 ![Planned engineering workflow](docs/figures/architecture.svg)
 
-> **Status: v0.0 — initial scaffold.** This repository is under development. The diagram is conceptual; no implemented algorithms, passing tests or validated results are claimed.
+> **Status: v0.0 - initial scaffold.** This repository is under development. The diagram is conceptual; no implemented algorithms, passing tests or validated results are claimed.
 
 ## Project overview
 
@@ -25,12 +25,12 @@ All milestones below are planned, not completed.
 
 | Phase | Learning and implementation scope |
 | --- | --- |
-| 01 — Foundations | ODEs, Euler/RK4, state-space representation, numerical convergence |
-| 02 — Flight dynamics | Civil longitudinal and lateral-directional dynamics, trim and linearization concepts |
-| 03 — Feedback control | PID, state feedback, LQR and observer fundamentals |
-| 04 — Robust control | Sensitivity functions, stability margins, uncertainty studies; H-infinity as a stretch topic |
-| 05 — Safety analysis | Conceptual flight-envelope monitoring and analysis of simulated unusual-attitude scenarios; no operational recovery system |
-| 06 — Verification | Regression tests, assumptions, plots, reproducible experiments and technical report |
+| 01 - Foundations | ODEs, Euler/RK4, state-space representation, numerical convergence |
+| 02 - Flight dynamics | Civil longitudinal and lateral-directional dynamics, trim and linearization concepts |
+| 03 - Feedback control | PID, state feedback, LQR and observer fundamentals |
+| 04 - Robust control | Sensitivity functions, stability margins, uncertainty studies; H-infinity as a stretch topic |
+| 05 - Safety analysis | Conceptual flight-envelope monitoring and analysis of simulated unusual-attitude scenarios; no operational recovery system |
+| 06 - Verification | Regression tests, assumptions, plots, reproducible experiments and technical report |
 
 **Minimum viable portfolio deliverable:** A documented low-order model with reproducible open-loop and closed-loop experiments, a controller comparison and numerical verification.
 
