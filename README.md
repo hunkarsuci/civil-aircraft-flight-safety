@@ -4,7 +4,7 @@
 
 ![Planned engineering workflow](docs/figures/architecture.svg)
 
-> **Status: v0.0 - initial scaffold.** This repository is under development. The diagram is conceptual; no implemented algorithms, passing tests or validated results are claimed.
+> **Status:** Initial executable educational example. Remaining roadmap phases are planned.
 
 ## Project overview
 
@@ -21,7 +21,7 @@ This project is part of an independent three-repository GNC engineering portfoli
 
 ## Development roadmap
 
-All milestones below are planned, not completed.
+The first numerical example is implemented; the broader milestones below remain planned.
 
 | Phase | Learning and implementation scope |
 | --- | --- |
@@ -99,3 +99,12 @@ The repository may draw on general engineering assurance principles, but makes n
 ## License
 
 See [LICENSE](LICENSE).
+
+## First executable example
+
+Educational normalized decay model dy/dt = -y, y(0)=1, analytic solution exp(-t). Euler and RK4 are compared over two seconds at four step sizes. This verifies numerical integration independently of the B747 control study. It is not an aircraft model or safety assessment.
+
+```bash
+python python/main.py
+python -m unittest discover -s tests/python
+```
